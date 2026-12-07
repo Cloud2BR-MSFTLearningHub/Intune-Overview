@@ -14,7 +14,7 @@ Last updated: 2026-08-04
 
 - [Planning guide to move to Intune](https://learn.microsoft.com/en-us/intune/fundamentals/planning-guide)
 - [Migration guide to Intune](https://learn.microsoft.com/en-us/intune/fundamentals/setup-migration)
-- [Microsoft Intune licensing](https://learn.microsoft.com/en-us/intune/fundamentals/licenses)
+- [Microsoft Intune licensing](https://learn.microsoft.com/en-us/intune/fundamentals/licensing)
 
 </details>
 
