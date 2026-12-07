@@ -14,6 +14,7 @@ Last updated: 2026-08-04
 
 - [Enroll devices in Intune](https://learn.microsoft.com/en-us/intune/device-enrollment/enroll-devices)
 - [Intune enrollment guide](https://learn.microsoft.com/en-us/intune/device-enrollment/guide)
+- [Linux enrollment requirements](https://learn.microsoft.com/en-us/intune/user-help/enrollment/enroll-linux)
 
 </details>
 
@@ -35,7 +36,10 @@ Last updated: 2026-08-04
 | iOS/iPadOS | User enrollment or device enrollment | Automated Device Enrollment or Configurator |
 | macOS | Company Portal user-driven enrollment | Automated Device Enrollment or direct provisioning |
 | Windows | Work account connect or Company Portal | Entra join, Autopilot, co-management, provisioning package |
-| Linux | User enrollment with supported scenarios | Organization-managed Linux design as applicable |
+| Linux | Personal-device enrollment isn't supported | User enrollment of supported corporate-owned Linux devices |
+
+Linux enrollment has distribution, version, desktop environment, and other
+requirements; consult the current Linux enrollment guidance before planning.
 
 ## Pre-enrollment controls
 
